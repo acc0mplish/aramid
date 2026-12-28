@@ -1,0 +1,6 @@
+{
+  "name": "VM 워크스테이션 대시보드",
+  "description": "가상 머신 성능 지표, 하드웨어 구성 및 게스트 콘솔을 한눈에 관리하는 한국어 가상화 대시보드 (라이트/다크 모드 지원)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
